@@ -1,0 +1,11 @@
+[project]
+name = "simple-file-catch"
+version = "0.1.0"
+description = "Simple HTTP server for file uploads"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+]
